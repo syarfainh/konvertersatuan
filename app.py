@@ -16,11 +16,11 @@ st.caption("untuk our future engineer🛸🦺⚙")
 
 
 with st.sidebar:
-     st.write("Kelompok 18: 
-     Muhammad Nur Rhozyqin Rantauan 16926299
-     Chairani Adia Natalie 16926295
-     Syarifah Aini 16926291
-     Chrismes Dapotnagok Junior Siburian 16926303")
+    st.write("**Kelompok 18**")
+    st.write("Muhammad Nur Rhozyqin Rantauan (16926299)")
+    st.write("Chairani Adia Natalie (16926295)")
+    st.write("Syarifah Aini (16926291)")
+    st.write("Chrismes Dapotnagok Junior Siburian (16926303)")
 
 # Pilih kategori
 daftar_kategori = ["Kecepatan", "Panjang", "Tekanan", "Massa", "Suhu",
