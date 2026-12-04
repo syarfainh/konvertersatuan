@@ -1,7 +1,7 @@
 import streamlit as st
 
 
-st.set_page_config(page_title="Konversi Besaran Fisik", page_icon="")
+st.set_page_config(page_title="Konversi Multisatuan", page_icon="🥇")
 
 
 # Fungsi untuk menghitung konversi 
