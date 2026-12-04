@@ -11,12 +11,16 @@ def konversi(nilai, faktor_asal, faktor_tujuan):
 
 
 # Tampilan web
-st.title("PROGRAM KONVERSI BESARAN KE MULTI-SATUAN")
-st.caption("Pilih kategori, masukkan nilai, pilih satuan asal, lalu klik Konversi.")
+st.title("KONVERTER SATUAN TEKNIK")
+st.caption("untuk our future engineer🛸🦺⚙")
 
-# >>> TAMBAH DI SINI (sidebar, logo, nama kelompok, dll)
+
 with st.sidebar:
-     st.write("Kelompok 18: nama1, nama2, nama3")
+     st.write("Kelompok 18: 
+     Muhammad Nur Rhozyqin Rantauan 16926299
+     Chairani Adia Natalie 16926295
+     Syarifah Aini 16926291
+     Chrismes Dapotnagok Junior Siburian 16926303")
 
 # Pilih kategori
 daftar_kategori = ["Kecepatan", "Panjang", "Tekanan", "Massa", "Suhu",
@@ -116,6 +120,8 @@ if st.button("Konversi", type="primary", use_container_width=True):
                 )
 
             # print
-            st.write(f"{nilai:g} {satuan[asal - 1]} = {round(hasil, 6)} {satuan[i]}")
+            st.succes(f"{nilai:g} {satuan[asal - 1]} = {round(hasil, 6)} {satuan[i]}")
 
-# >>> TAMBAH FITUR BARU DI SINI (grafik, riwayat, tombol lain, dll)
+st.divider()
+st.caption("Semangatt teman-teman, good luck!")
+st.caption("Dibuat oleh Kelompok 18 - WI1102 Berpikir Komputasional - FTMD ITB 2026")
