@@ -1,36 +1,30 @@
 import streamlit as st
 
-# =====================================================
-# VERSI WEB dari "PROGRAM KONVERSI BESARAN FISIK"
-# Kode konversi di bawah SAMA dengan kodemu (Project_2_berkom.py).
-# Yang diganti cuma input() -> widget web dan print() -> st.write()
-# Jalankan dengan:  streamlit run app.py
-# =====================================================
 
-st.set_page_config(page_title="Konversi Besaran Fisik", page_icon="🔧")
+st.set_page_config(page_title="Konversi Besaran Fisik", page_icon="")
 
 
-# Fungsi untuk menghitung konversi (SAMA PERSIS dengan kodemu)
+# Fungsi untuk menghitung konversi 
 def konversi(nilai, faktor_asal, faktor_tujuan):
     hasil = nilai * faktor_asal / faktor_tujuan
     return hasil
 
 
-# ===== TAMPILAN WEB =====
-st.title("🔧 PROGRAM KONVERSI BESARAN FISIK")
+# Tampilan web
+st.title("PROGRAM KONVERSI BESARAN KE MULTI-SATUAN")
 st.caption("Pilih kategori, masukkan nilai, pilih satuan asal, lalu klik Konversi.")
 
 # >>> TAMBAH DI SINI (sidebar, logo, nama kelompok, dll)
-# with st.sidebar:
-#     st.write("Kelompok X: nama1, nama2, nama3")
+with st.sidebar:
+     st.write("Kelompok 18: nama1, nama2, nama3")
 
-# Pilih kategori (menggantikan input("Pilih kategori: "))
+# Pilih kategori
 daftar_kategori = ["Kecepatan", "Panjang", "Tekanan", "Massa", "Suhu",
                    "Gaya", "Energi", "Daya", "Sudut"]
 pilihan_kategori = st.selectbox("Pilih kategori", daftar_kategori)
 kategori = daftar_kategori.index(pilihan_kategori) + 1   # jadi angka 1-9 seperti kodemu
 
-# ===== DATA KATEGORI (SAMA dengan kodemu) =====
+# data kategori
 if kategori == 1:
     nama = "Kecepatan"
     satuan = ["m/s", "km/jam", "knot", "mph"]
@@ -76,23 +70,23 @@ elif kategori == 9:
     pi = 3.141592653589793
     faktor = [1, pi / 180]
 
-# Memasukkan nilai (menggantikan input("Masukkan nilai: "))
+# Memasukkan nilai
 nilai = st.number_input("Masukkan nilai", value=1.0, format="%g")
 
-# Pilih satuan asal (menggantikan daftar satuan + input("Pilih satuan asal: "))
+# Pilih satuan asal
 pilihan_asal = st.selectbox("Pilih satuan asal", satuan)
 asal = satuan.index(pilihan_asal) + 1   # nomor satuan 1,2,3... seperti kodemu
 
-# Tombol (menggantikan Enter di terminal)
+# Tombol
 if st.button("Konversi", type="primary", use_container_width=True):
 
-    st.subheader("===== HASIL KONVERSI =====")
+    st.subheader("HASIL KONVERSI")
 
     for i in range(len(satuan)):
 
         if i != asal - 1:
 
-            # Konversi suhu (SAMA dengan kodemu)
+            # Konversi suhu
             if kategori == 5:
 
                 if asal == 1:
@@ -113,7 +107,7 @@ if st.button("Konversi", type="primary", use_container_width=True):
                 else:
                     hasil = celsius * 9 / 5 + 32
 
-            # Konversi satuan lainnya (SAMA dengan kodemu)
+            # Konversi satuan lainnya
             else:
                 hasil = konversi(
                     nilai,
@@ -121,7 +115,7 @@ if st.button("Konversi", type="primary", use_container_width=True):
                     faktor[i]
                 )
 
-            # print(...) diganti st.write(...)
+            # print
             st.write(f"{nilai:g} {satuan[asal - 1]} = {round(hasil, 6)} {satuan[i]}")
 
 # >>> TAMBAH FITUR BARU DI SINI (grafik, riwayat, tombol lain, dll)
