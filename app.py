@@ -120,7 +120,7 @@ if st.button("Konversi", type="primary", use_container_width=True):
                 )
 
             # print
-            st.succes(f"{nilai:g} {satuan[asal - 1]} = {round(hasil, 6)} {satuan[i]}")
+            st.success(f"{nilai:g} {satuan[asal - 1]} = {round(hasil, 6)} {satuan[i]}")
 
 st.divider()
 st.caption("Semangatt teman-teman, good luck!")
