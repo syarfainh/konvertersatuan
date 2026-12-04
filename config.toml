@@ -1,0 +1,8 @@
+[theme]
+base = "light"
+primaryColor = "#6C8CFF"
+backgroundColor = "#F5F8FF"
+secondaryBackgroundColor = "#E4ECFF"
+textColor = "#2B3050"
+font = "Quicksand:https://fonts.googleapis.com/css2?family=Quicksand&display=swap"
+headingFont = "Fredoka:https://fonts.googleapis.com/css2?family=Fredoka&display=swap"
